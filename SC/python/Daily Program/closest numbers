@@ -1,0 +1,8 @@
+# make a program that finds which two numbers are the closest
+# it gets n for the input amount
+# if there are multiple closest ones, the first one prints.
+# the two numbers should be selected from the two different index.
+# No sort allowed.
+# Solve it with loop syntax and conditions syntax.
+# No hints!
+
